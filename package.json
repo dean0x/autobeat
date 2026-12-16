@@ -103,7 +103,7 @@
     "@modelcontextprotocol/sdk": "^1.24.3",
     "ansi-escapes": "^7.3.0",
     "better-sqlite3": "^12.8.0",
-    "cron-parser": "^4.9.0",
+    "cron-parser": "^5.10.6",
     "ink": "^6.8.0",
     "picocolors": "1.1.1",
     "react": "^19.2.5",
